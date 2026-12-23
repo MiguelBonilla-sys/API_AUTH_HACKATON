@@ -1,5 +1,7 @@
 # API Auth Gateway 🚀
 
+[Ficha del proyecto en el portafolio de Miguel Bonilla](https://mangel14.dev/es/proyectos/api-auth-hackaton)
+
 Un **API Gateway** basado en FastAPI que proporciona acceso autenticado a la API externa de inventario de activos. Actúa como un proxy seguro con **control de acceso basado en propiedad**, requiriendo autenticación JWT antes de reenviar solicitudes a la API de inventario externa.
 
 ## 🏗️ Arquitectura del Sistema
